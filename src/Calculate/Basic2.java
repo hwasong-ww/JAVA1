@@ -1,3 +1,5 @@
+package Calculate;
+
 //기본 정수형 여러개 배워보기
 //결과적으로는 int형을 기본으로 작성하여야 하는 것이 오류가 생길 확률이 적어진다.
 public class Basic2 {

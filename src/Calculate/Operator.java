@@ -1,4 +1,4 @@
-// 산술 연산자 연습
+package Calculate;// 산술 연산자 연습
 
 public class Operator {
     public static void main(String[] args) {

@@ -1,3 +1,5 @@
+package ForTest;
+
 import java.util.Scanner;
 
 public class ForTest8 {

@@ -1,3 +1,5 @@
+package Calculate;
+
 //변수 선언,초기화
 public class Basic1 {
     public static void main(String[] args) {

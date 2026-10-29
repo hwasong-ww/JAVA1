@@ -1,4 +1,4 @@
-/*
+package Calculate;/*
     키보드 입력 예제
  */
 import java.util.Scanner; //1. 클래스 불러오기

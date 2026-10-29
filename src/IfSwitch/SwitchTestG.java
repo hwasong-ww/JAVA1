@@ -1,3 +1,4 @@
+package IfSwitch;
 
 import java.util.Scanner;
 public class SwitchTestG {

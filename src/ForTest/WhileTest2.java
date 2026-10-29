@@ -1,3 +1,5 @@
+package ForTest;
+
 import java.util.Scanner;
 public class WhileTest2 {
     public static void main(String[] args) {

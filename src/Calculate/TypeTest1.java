@@ -1,4 +1,4 @@
-/* JaVA의 기본형*/
+package Calculate;/* JaVA의 기본형*/
 
 public class TypeTest1 {
     public static void main(String[] args) {

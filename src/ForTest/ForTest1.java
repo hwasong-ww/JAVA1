@@ -1,3 +1,5 @@
+package ForTest;
+
 public class ForTest1 {
     public static void main(String[] args) {
         //초기식; 조건식; 증감식

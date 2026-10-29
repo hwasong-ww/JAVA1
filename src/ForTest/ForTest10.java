@@ -1,3 +1,5 @@
+package ForTest;
+
 public class ForTest10 {
     public static void main(String[] args) {
 

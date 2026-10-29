@@ -1,3 +1,5 @@
+package ForTest;
+
 public class ForTest7 {
     public static void main(String[] args) {
         //중첩된 반복문

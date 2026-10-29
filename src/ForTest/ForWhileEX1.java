@@ -1,3 +1,4 @@
+package ForTest;
 
 public class ForWhileEX1 {
     public static void main(String[] args) {

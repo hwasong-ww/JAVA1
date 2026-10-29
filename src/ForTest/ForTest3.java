@@ -1,4 +1,4 @@
-//1-10까지의 합
+package ForTest;//1-10까지의 합
 
 public class ForTest3 {
     public static void main(String[] args) {
