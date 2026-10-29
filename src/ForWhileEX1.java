@@ -17,14 +17,5 @@ public class ForWhileEX1 {
             sum=sum+i; //순서 잘 확인해보기
         }
         System.out.println("1~"+i+"의 합계="+sum);
-
-        /* 교수님 풀이
-        sum=n=0;
-        while (sum<4000){
-            ++n;
-            sum+=n;
-        }
-        System.out.println("1~"+i+"의 합계="+sum);
-         */
     }
 }
